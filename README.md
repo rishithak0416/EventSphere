@@ -9,7 +9,7 @@ EventSphere is a web-based platform designed to make college event discovery and
 
 ## ✨ Features
 
-- Browse available college events
+- Browse available college events and programs
 - Register for events
 - Prevent duplicate registrations
 - View registration status
